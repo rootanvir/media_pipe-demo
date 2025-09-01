@@ -25,9 +25,14 @@ This project implements various computer vision capabilities using Google's Medi
 
 ### Required Packages
 
-bash
+Install these package before run
 
-Plain textANTLR4BashCC#CSSCoffeeScriptCMakeDartDjangoDockerEJSErlangGitGoGraphQLGroovyHTMLJavaJavaScriptJSONJSXKotlinLaTeXLessLuaMakefileMarkdownMATLABMarkupObjective-CPerlPHPPowerShell.propertiesProtocol BuffersPythonRRubySass (Sass)Sass (Scss)SchemeSQLShellSwiftSVGTSXTypeScriptWebAssemblyYAMLXML`   pip install opencv-python mediapipe numpy   `
+```bash
+  pip install opencv-python
+  pip install mediapipe
+```
+
+`
 
 ### Package Details
 
